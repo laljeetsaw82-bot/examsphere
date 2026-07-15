@@ -49,7 +49,7 @@ const Register = () => {
 
           <div>
             <label className="mb-1 block text-sm font-medium">Full name</label>
-            <input className="input-field" placeholder="Ram Kumar Saha" {...register("name", { required: "Name is required" })} />
+            <input className="input-field" placeholder="Enter Your Name" {...register("name", { required: "Name is required" })} />
             {errors.name && <p className="mt-1 text-xs text-red-500">{errors.name.message}</p>}
           </div>
 
